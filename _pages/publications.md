@@ -29,8 +29,8 @@ You can also find my articles on [my Google Scholar profile](https://scholar.goo
 
 ## Conferences
 
-* Shreeram Murali, Shankar A. Deka, and Dominik Baumann, "Computationally efficient safe exploration in reinforcement learning," IEEE Conference on Decision and Control, 2026 (accepted).
-* Abdullah Tokmak, Toni Karvonen, Thomas B. Schön, and Dominik Baumann, "Safe learning-based control via function-based uncertainty quantification," IEEE Conference on Decision and Control, 2026 (accepted).
+* Shreeram Murali, Shankar A. Deka, and Dominik Baumann, "Computationally efficient safe exploration in reinforcement learning," IEEE Conference on Decision and Control, 2026, [arXiv](https://arxiv.org/abs/2609.22919).
+* Abdullah Tokmak, Toni Karvonen, Thomas B. Schön, and Dominik Baumann, "Safe learning-based control via function-based uncertainty quantification," IEEE Conference on Decision and Control, 2026, [arXiv](https://arxiv.org/abs/2604.01173).
 * Shreya Das, Kundan Kumar, Muhammad Iqbal, Outi Savolainen, Dominik Baumann, Laura Ruotsalainen, and Simo Särkkä, "Integrating Lagrangian neural networks into the Dyna framework for reinforcement learning," European Signal Processing Conference, 2026, [arXiv](https://arxiv.org/abs/2603.08468).
 * Qingyun Guo, Junyi Shi, Tomasz P. Kucner, and Dominik Baumann, "Priority-driven control and communication in decentralized multi-agent systems via reinforcement learning," IFAC World Congress, 2026, [arXiv](https://arxiv.org/abs/2605.10482).
 * Amirsaman Mirjalili, Elham Kowsari, Dominik Baumann, and Reza Ghabcheloo, "IMU to joint extrinsic calibration of articulated link pairs for heavy-duty machinery," IFAC World Congress, 2026 (accepted).
