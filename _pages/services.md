@@ -15,7 +15,9 @@ author_profile: true
 * Co-organization of an open invited track on "Control for Next Generation Wireless Networks" at the IFAC World Congress, 2020.
 * Ombudsperson at the Max Planck Institute for Intelligent Systems, Tübingen, Germany, 2018-2021.
 
-## Associate edditor and program committee member for conferences
+## Associate edditor and program committee member
+* IEEE Control Systems Letters, from 2027
+* Learning for Dynamics and Control Conference, 2027
 * IEEE/RSJ International Conference on Intelligent Robots and Systems, 2024-2026.
 * European Workshop on Reinforcement Learning, 2025.
 * IFAC Conference on Advances in Control Education, 2022 and 2025.
