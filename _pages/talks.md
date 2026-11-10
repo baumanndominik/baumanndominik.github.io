@@ -5,6 +5,7 @@ permalink: /talks/
 author_profile: true
 ---
 
+* **Talk:** Kolloquium Technische Kybernetik, University of Stuttgart, Stuttgart, Germany, Nov. 2026.
 * **Talk:** Seminar at New York University, New York City, NY, USA, Sep. 2026.
 * **Talk:** Seminar at Leibniz University Hanover, Hanover, Germany, Aug. 2026.
 * **Talk:** Workshop on Real-World Reinforcement Learning, Hanover, Germany, Aug. 2026.
