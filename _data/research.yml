@@ -1,0 +1,90 @@
+# _data/research.yml
+# Each area: question, title, text (Research page), line (home-page tile), up to three papers.
+
+areas:
+- id: ergodicity
+  question: What should a learning agent optimize?
+  title: Ergodicity-aware reinforcement learning
+  text: The expected return averages over many independent realizations of an environment. When rewards compound, this average can differ sharply from what a single agent experiences over time. We study when the expected return fails as an objective and how transformed returns let standard RL algorithms optimize the long-term performance of individual agents. This is the core of the ERC project ErgCRL.
+  line: Optimizing the long-term performance of individual agents instead of the expected return.
+  papers:
+  - title: Ergodicity in reinforcement learning
+    venue: Phil. Trans. R. Soc. A 2026
+    url: https://arxiv.org/abs/2603.10895
+  - title: Reinforcement learning with non-ergodic reward increments
+    venue: TMLR 2025
+    url: https://arxiv.org/abs/2310.11335
+  - title: 'Beyond expected value: geometric mean optimization'
+    venue: CDC 2025
+    url: https://arxiv.org/abs/2508.21443
+- id: theory
+  question: How can it learn efficiently?
+  title: Efficient reinforcement learning algorithms
+  text: Value-based methods such as Q-learning learn the value of every action separately, so actions that are rarely tried slow learning down. We develop algorithms that share information across actions, for example advantage-based methods that split values into a common state value and action-specific advantages, and prove that they converge, with finite-sample guarantees on how much data they need. This builds on a unified analysis of value iteration in the discounted and the average-reward setting.
+  line: Algorithms that share information across actions, with convergence and finite-sample guarantees.
+  papers:
+  - title: 'Revisiting value iteration: unified analysis of discounted and average-reward cases'
+    venue: NeurIPS 2026
+    url: https://arxiv.org/abs/2510.23914
+- id: safe
+  question: How can it learn safely?
+  title: Safe learning and uncertainty quantification
+  text: Learning on physical systems must respect safety constraints while it explores. We develop safe Bayesian optimization and safe reinforcement learning with guarantees, uncertainty quantification that needs fewer assumptions, and lightweight algorithms that keep these guarantees at low computational cost.
+  line: Exploration with safety guarantees, at low computational cost.
+  papers:
+  - title: Safe exploration in reproducing kernel Hilbert spaces
+    venue: AISTATS 2025
+    url: https://arxiv.org/abs/2503.10352
+  - title: Safety and optimality in learning-based control at low computational cost
+    venue: IEEE TAC 2025
+    url: https://arxiv.org/abs/2505.08026
+  - title: 'GoSafeOpt: scalable safe exploration for global optimization'
+    venue: Artificial Intelligence 2023
+    url: https://arxiv.org/abs/2201.09562
+- id: causality
+  question: How can it tell cause from effect?
+  title: Causality in dynamical systems
+  text: Control systems let us intervene, which makes them a natural setting for learning cause and effect. We design experiments that reveal the causal structure of dynamical systems, and use causal reasoning to transfer learned decisions to new environments.
+  line: Identifying cause and effect through experiments, and transferring decisions across environments.
+  papers:
+  - title: Identifying causal structure in dynamical systems
+    venue: TMLR 2022
+    url: https://arxiv.org/abs/2006.03906
+  - title: Transfer learning in latent contextual bandits via causal transportability
+    venue: CLeaR 2025
+    url: https://arxiv.org/abs/2502.20153
+  - title: 'Learning by doing: controlling a dynamical system using causality, control, and RL'
+    venue: NeurIPS 2021 Competition
+    url: https://arxiv.org/abs/2202.06052
+- id: networked
+  question: How do many agents learn and act with limited communication?
+  title: Networked and multi-agent systems
+  text: Feedback loops increasingly close over wireless networks and among many agents that share limited communication. We co-design control and communication, from stability guarantees for control over low-power wireless networks to learned, priority-driven communication in multi-agent systems.
+  line: Co-designing control and communication over wireless networks and among many agents.
+  papers:
+  - title: Feedback control goes wireless · Best Paper Award
+    venue: ICCPS 2019
+    url: https://arxiv.org/abs/1804.08986
+  - title: Wireless control for smart manufacturing
+    venue: Proceedings of the IEEE 2021
+    url: https://arxiv.org/abs/2010.09087
+  - title: Priority-driven control and communication in decentralized multi-agent systems
+    venue: IFAC World Congress 2026
+    url: https://arxiv.org/abs/2605.10482
+  video: https://youtu.be/AtULmfGkVCE
+industry:
+- who: Konecranes
+  what: Safe, efficient, and robust learning for mobile machines such as port cranes
+- who: ABB
+  what: Causal inference, including an industrial Ph.D. project
+- who: Wärtsilä
+  what: Nonlinear model predictive control
+funding:
+- when: 2027–2031
+  what: 'European Research Council, ERC Starting Grant ErgCRL: Ergodicity-aware Continual Reinforcement Learning'
+- when: 2026–2028
+  what: European Laboratory for Learning and Intelligent Systems (ELLIS), funding for one postdoctoral researcher
+- when: 2026–2028
+  what: 'Finnish Research Impact Foundation, Tandem Industry Academia: Safe, Efficient, and Robust Learning for Mobile Machines'
+- when: 2024–2027
+  what: Finnish Center for Artificial Intelligence (FCAI), funding for two postdoctoral researchers and two Ph.D. students

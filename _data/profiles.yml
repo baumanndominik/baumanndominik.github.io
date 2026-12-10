@@ -1,0 +1,14 @@
+# _data/profiles.yml
+
+- label: Email
+  url: mailto:dominik.baumann@aalto.fi
+- label: Google Scholar
+  url: https://scholar.google.com/citations?user=bJX8-CEAAAAJ&hl=en
+- label: GitHub
+  url: https://github.com/baumanndominik
+- label: ORCID
+  url: https://orcid.org/0000-0001-7340-2180
+- label: LinkedIn
+  url: https://www.linkedin.com/in/baumanndominik
+- label: YouTube
+  url: https://www.youtube.com/user/therangen

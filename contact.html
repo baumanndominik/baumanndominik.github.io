@@ -1,0 +1,22 @@
+---
+layout: default
+title: Contact
+permalink: /contact/
+---
+<div class="page-intro">
+  <h1>Contact</h1>
+  <p>I am located at the Department of Electrical Engineering and Automation at Aalto University.</p>
+</div>
+<div class="contact-grid">
+  <div class="contact-card"><span class="label">Email</span><a class="big" href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+  <div class="contact-card"><span class="label">Visiting address</span><address>Room 2569, ITC<br>Maarintie 8<br>02150 Espoo, Finland</address></div>
+  <div class="contact-card"><span class="label">Postal address</span><address>P.O. Box 11000 (Otakaari 1B)<br>FI-00076 Aalto, Finland</address></div>
+</div>
+<section class="section">
+  <h2 class="section-title">Elsewhere</h2>
+  <div class="chips">
+    <a class="chip" href="https://research.aalto.fi/en/persons/dominik-baumann">Aalto research profile ↗</a>
+    {% for p in site.data.profiles %}{% unless p.label == "Email" %}<a class="chip" href="{{ p.url }}">{{ p.label }} ↗</a>
+    {% endunless %}{% endfor %}
+  </div>
+</section>

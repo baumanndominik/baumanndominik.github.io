@@ -1,0 +1,75 @@
+# _data/news.yml
+# Newest first. The home page shows the first four entries; /news/ shows all.
+# date: "Mon YYYY"; kind: short label (CDC, Talk, Grant, ...); links are optional.
+
+- date: Dec 2026
+  kind: CDC
+  title: Two papers on safe learning
+  where: CDC 2026 · Honolulu
+  text: CoLSafe-MDP explores constrained Markov decision processes safely using the lightweight Nadaraya–Watson estimator instead of Gaussian processes, tested on Martian terrain data. A second paper builds high-probability uncertainty tubes with the scenario approach, without smoothness assumptions, and uses them to tune a Furuta pendulum safely.
+  links:
+  - label: 'arXiv: CoLSafe-MDP'
+    url: https://arxiv.org/abs/2609.22919
+  - label: 'arXiv: uncertainty tubes'
+    url: https://arxiv.org/abs/2604.01173
+- date: Dec 2026
+  kind: NeurIPS
+  title: Value iteration converges geometrically for average reward
+  where: NeurIPS 2026 · Sydney
+  text: A unified analysis of discounted and average-reward value iteration, with geometric convergence in the average-reward case and rates faster than the discount factor in the discounted one.
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2510.23914
+- date: Nov 2026
+  kind: Talk
+  title: Learning and optimization for non-stationary and non-ergodic dynamical systems
+  where: University of Stuttgart
+  text: Why the expected return can fail as an objective when environments change and individual long-term outcomes matter, how transformed returns address this, and how to detect changes and adapt policies with safety guarantees.
+  links:
+  - label: Talk announcement
+    url: https://www.ist.uni-stuttgart.de/events/Talk-of-Prof.-Dominik-Baumann/
+- date: Sep 2026
+  kind: Talk
+  title: Ergodicity-aware continual reinforcement learning
+  where: New York University
+  text: On optimizing the long-term performance of individual agents in non-ergodic environments, and on adapting learned policies safely when the environment changes.
+- date: Sep 2026
+  kind: Grant
+  title: ERC Starting Grant for ErgCRL
+  where: European Research Council
+  text: The European Research Council announced funding for Ergodicity-aware Continual Reinforcement Learning. The project starts on January 1, 2027; two new Ph.D. students will join the group.
+  links:
+  - label: Research on ergodicity
+    url: /research/
+- date: Sep 2026
+  kind: Event
+  title: 'Seminar “Quantum, Robotics, AI: Crossroads?”'
+  where: Aalto University · Espoo
+  text: Organized through the IEEE Finland CSS/RAS/SMCS joint chapter, with invited speakers from industry and academia.
+  links:
+  - label: Event page
+    url: https://r8.ieee.org/finland-cssrasmc/2026/09/14/quantum-roboticsai-crossroads/
+- date: Jul 2026
+  kind: ICML
+  title: Online Bayesian experimental design for partially observed systems
+  where: ICML 2026 · Seoul
+  text: New estimators of the expected information gain that marginalize latent states, enabling online experimental design in nonlinear state-space models.
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2511.04403
+- date: Jun 2026
+  kind: Grant
+  title: ELLIS funding for a postdoctoral researcher
+  where: ELLIS
+  text: The European Laboratory for Learning and Intelligent Systems funds a postdoctoral researcher in the group until 2028.
+  links:
+  - label: Research
+    url: /research/
+- date: Jan 2026
+  kind: Grant
+  title: Safe, efficient and robust learning for mobile machines
+  where: Finnish Research Impact Foundation
+  text: 'A Tandem Industry Academia project with Konecranes: training mobile machines such as port cranes to operate safely in harsh weather.'
+  links:
+  - label: Funded projects
+    url: https://www.vaikuttavuussaatio.fi/en/funded-projects/tandem-industry-academia-tia-seed-2025/

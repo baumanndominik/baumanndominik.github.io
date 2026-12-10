@@ -1,0 +1,40 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+script: /assets/js/publications.js
+---
+<div class="page-intro">
+  <h1>Publications</h1>
+  <p>Journal and conference papers, reports and theses. Most papers have an open-access version on arXiv, and code for most of them is on <a href="https://github.com/baumanndominik">GitHub</a>. Also on <a href="https://scholar.google.com/citations?user=bJX8-CEAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+</div>
+
+{% assign pubs = site.data.publications %}
+{% assign types = "all:All,journal:Journals,conference:Conferences,report:Reports,thesis:Theses" | split: "," %}
+<div class="filters" role="group" aria-label="Filter by type" hidden>
+  {% for t in types %}{% assign parts = t | split: ":" %}{% if parts[0] == "all" %}{% assign n = pubs.size %}{% else %}{% assign sel = pubs | where: "type", parts[0] %}{% assign n = sel.size %}{% endif %}
+  <button type="button" data-type="{{ parts[0] }}" aria-pressed="{% if parts[0] == 'all' %}true{% else %}false{% endif %}">{{ parts[1] }} <span class="count">{{ n }}</span></button>
+  {% endfor %}
+</div>
+
+{% assign labels = "journal:Journal,conference:Conference,report:Report,thesis:Thesis" | split: "," %}
+{% assign years = pubs | group_by: "year" | sort: "name" | reverse %}
+{% for y in years %}
+<section class="year-group" data-year>
+  <h2>{{ y.name }}</h2>
+  <ol>
+    {% for p in y.items %}
+    <li class="pub" data-type="{{ p.type }}">
+      {% if p.links %}<a class="t" href="{{ p.links[0].url }}">{{ p.title }}</a>{% else %}<span class="t">{{ p.title }}</span>{% endif %}
+      <p class="a">{{ p.authors | replace: "Dominik Baumann", "<strong>Dominik Baumann</strong>" }}</p>
+      <div class="meta">
+        {% for l in labels %}{% assign lp = l | split: ":" %}{% if lp[0] == p.type %}<span class="tag plain">{{ lp[1] }}</span>{% endif %}{% endfor %}
+        <span class="venue">{{ p.venue }}</span>
+        {% if p.award %}<span class="tag award">{{ p.award }}</span>{% endif %}
+        {% for l in p.links %}<a href="{{ l.url }}">{{ l.label }} ↗</a>{% endfor %}
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endfor %}
