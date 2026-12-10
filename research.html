@@ -1,0 +1,49 @@
+---
+layout: default
+title: Research
+permalink: /research/
+---
+<div class="page-intro">
+  <h1>Research</h1>
+  <p>We work on learning and control for dynamical systems. Our research follows the questions a learning agent faces: what it should optimize, how it can learn efficiently, how it can learn safely, how it can tell cause from effect, and how many agents can learn and act together with limited communication. The full list is on the <a href="{{ '/publications/' | relative_url }}">publications page</a>.</p>
+</div>
+<nav class="pill-nav" aria-label="Research areas">
+  {% for a in site.data.research.areas %}<a class="pill" href="#{{ a.id }}">{{ a.title }}</a>
+  {% endfor %}
+</nav>
+
+{% for a in site.data.research.areas %}
+<section class="area" id="{{ a.id }}">
+  <div class="area-head">
+    <p class="question">{{ a.question }}</p>
+    <h2 class="section-title">{{ a.title }}</h2>
+  </div>
+  <div class="area-grid">
+    <div class="area-text">
+      <p>{{ a.text }}</p>
+      {% if a.video %}<a class="video-link" href="{{ a.video }}"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"></path></svg>Video of the wireless control testbed (YouTube) ↗</a>{% endif %}
+      <figure class="area-figure">{% include diagrams/{{ a.id }}.svg %}</figure>
+    </div>
+    <ul class="papers">
+      {% for p in a.papers %}<li><a class="paper" href="{{ p.url }}"><span class="t">{{ p.title }}</span><span class="v">{{ p.venue }} · arXiv ↗</span></a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endfor %}
+
+<section class="section">
+  <h2 class="section-title">Industry collaborations</h2>
+  <ul class="rows">
+    {% for i in site.data.research.industry %}<li><span class="who">{{ i.who }}</span><span class="text muted">{{ i.what }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Funding</h2>
+  <ul class="rows">
+    {% for f in site.data.research.funding %}<li><span class="when">{{ f.when }}</span><span class="text">{{ f.what }}</span></li>
+    {% endfor %}
+  </ul>
+</section>

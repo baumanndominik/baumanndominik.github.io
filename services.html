@@ -1,0 +1,26 @@
+---
+layout: default
+title: Service
+permalink: /services/
+---
+<div class="page-intro">
+  <h1>Service</h1>
+  <p>Community and editorial roles, conference committees, events I have organized, and public outreach.</p>
+</div>
+<nav class="pill-nav" aria-label="Sections">
+  {% for g in site.data.service %}<a class="pill" href="#{{ g.id }}">{{ g.title }} <span class="mono accent" style="font-size: 12px">{{ g.items.size }}</span></a>
+  {% endfor %}
+</nav>
+
+{% for g in site.data.service %}
+<section class="service-group" id="{{ g.id }}">
+  <div class="section-head">
+    <h2 class="section-title">{{ g.title }}</h2>
+    {% if g.note %}<p>{{ g.note }}</p>{% endif %}
+  </div>
+  <ul class="rows">
+    {% for i in g.items %}<li><span class="when">{{ i.when }}</span><span class="text">{{ i.text }}</span>{% if i.url %}<a class="link" href="{{ i.url }}">{{ i.link }} ↗</a>{% endif %}</li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

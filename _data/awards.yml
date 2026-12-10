@@ -1,0 +1,20 @@
+# _data/awards.yml
+
+- year: 2026
+  title: ERC Starting Grant
+  text: 'ErgCRL: Ergodicity-aware Continual Reinforcement Learning, 2027–2031.'
+- year: 2019
+  title: Best Paper Award
+  text: ACM/IEEE International Conference on Cyber-Physical Systems (ICCPS) for “Feedback control goes wireless.”
+  link:
+    label: arXiv
+    url: https://arxiv.org/abs/1804.08986
+- year: 2019
+  title: Best Demo Award
+  text: ACM/IEEE International Conference on Information Processing in Sensor Networks (IPSN).
+  link:
+    label: Demo paper
+    url: https://arxiv.org/pdf/1906.05554
+- year: 2019
+  title: Future Award
+  text: Ewald Marquardt Foundation.

@@ -1,0 +1,9 @@
+<li>
+  <div class="news-meta"><span class="date">{{ include.item.date }}</span><span class="tag">{{ include.item.kind }}</span></div>
+  <div class="news-body">
+    <h3>{{ include.item.title }}</h3>
+    {% if include.item.where %}<span class="where">{{ include.item.where }}</span>{% endif %}
+    <p>{{ include.item.text }}</p>
+    {% if include.item.links %}<div class="links">{% for l in include.item.links %}<a href="{% if l.url contains '://' %}{{ l.url }}{% else %}{{ l.url | relative_url }}{% endif %}">{{ l.label }} →</a>{% endfor %}</div>{% endif %}
+  </div>
+</li>

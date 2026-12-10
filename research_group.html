@@ -1,0 +1,36 @@
+---
+layout: default
+title: Group
+permalink: /research_group/
+---
+<div class="page-intro">
+  <h1>Cyber-Physical Systems Group</h1>
+  <p>I lead the <a href="https://www.aalto.fi/en/department-of-electrical-engineering-and-automation/cyber-physical-systems">Cyber-Physical Systems Group</a> in the Department of Electrical Engineering and Automation at Aalto University.</p>
+</div>
+
+{% assign active = site.data.members | where: "status", "active" %}
+{% assign groups = "postdoc:Postdocs,phd:Ph.D. students" | split: "," %}
+{% for g in groups %}{% assign parts = g | split: ":" %}
+{% assign people = active | where: "type", parts[0] %}
+{% if people.size > 0 %}
+<section class="section">
+  <h2 class="section-title">{{ parts[1] }}</h2>
+  <div class="people">
+    {% for m in people %}<a class="person" href="{{ m.url }}"><span class="n">{{ m.name }}</span><span class="r">{{ m.role }}</span></a>
+    {% endfor %}
+  </div>
+  {% if parts[0] == "phd" %}<p class="note"><strong>Joining in 2027:</strong> two Ph.D. students in the ERC project ErgCRL.</p>{% endif %}
+</section>
+{% endif %}
+{% endfor %}
+
+{% assign alumni = site.data.members | where: "status", "alumni" %}
+{% if alumni.size > 0 %}
+<section class="section">
+  <h2 class="section-title">Alumni</h2>
+  <div class="people">
+    {% for m in alumni %}<a class="person" href="{{ m.url }}"><span class="n">{{ m.name }}</span><span class="r">{{ m.role }}</span></a>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}

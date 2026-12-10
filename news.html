@@ -1,0 +1,12 @@
+---
+layout: default
+title: News
+permalink: /news/
+---
+<div class="page-intro">
+  <h1>News</h1>
+  <p>Papers, talks, grants and events from the group. This archive starts in January 2026; earlier highlights, such as awards, are listed on the <a href="{{ '/' | relative_url }}">home page</a>.</p>
+</div>
+<ol class="news">
+  {% for n in site.data.news %}{% include news-item.html item=n %}{% endfor %}
+</ol>

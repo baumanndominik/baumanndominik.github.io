@@ -1,0 +1,61 @@
+# _data/teaching.yml
+
+current:
+- level: Master's
+  title: Digital and Optimal Control
+  note: Responsible teacher · Control, Robotics, and Autonomous Systems major
+  url: https://courses.aalto.fi/courses/s/course/a053X000012Qy5oQAC/digital-and-optimal-control-d?language=en_US
+- level: Master's
+  title: Networked Control of Multi-agent Systems
+  note: Responsible teacher · Control, Robotics, and Autonomous Systems major
+  url: https://courses.aalto.fi/s/course/a057T00000IdbOxQAJ/networked-control-of-multiagent-systems?language=en_US
+- level: Bachelor's
+  title: Säätötekniikka (Control Engineering)
+  note: Taught together with Simo Särkkä
+  url: https://courses.aalto.fi/s/course/a057T0000095wrtQAA/control-engineering?language=en_US
+past:
+- year: '2026'
+  title: Lectures “Introduction to Robot Control” and “Safe Control Parameter Tuning and Uncertainty Quantification”
+  where: University of Oulu, Finland
+  desc: Part of the 14th International UBI Summer School.
+  url: https://ubicomp.oulu.fi/ubiss2026
+- year: '2022'
+  title: Course “Automatic Control II”
+  where: Uppsala University, Sweden
+  desc: Teaching assistant, teaching of exercise lectures.
+  url: ''
+- year: '2022'
+  title: Course “Reinforcement Learning”
+  where: Uppsala University, Sweden
+  desc: Two guest lectures on exploration theory, and recent advances and challenges of reinforcement learning.
+  url: ''
+- year: '2021'
+  title: Tutorial “An Introduction to Artificial Intelligence”
+  where: RWTH Aachen University, Germany
+  desc: Four lectures as part of the summer school “Production Technology meets Industry 4.0.”
+  url: ''
+- year: '2021'
+  title: Seminar “Ethics of Artificial Intelligence and Robotics”
+  where: RWTH Aachen University, Germany
+  desc: A new seminar covering ethical and societal impacts of artificial intelligence and robotics.
+  url: ''
+- year: '2021'
+  title: Course “Computer Science in Mechanical Engineering II”
+  where: RWTH Aachen University, Germany
+  desc: Teaching assistant, teaching of exercise lectures.
+  url: ''
+- year: '2019'
+  title: Course “Statistical Learning Methods and Stochastic Control”
+  where: University of Stuttgart, Germany
+  desc: Design and supervision of a project for a group of three students.
+  url: ''
+- year: '2018'
+  title: Tutorial “Introduction to Control Theory”
+  where: Arosa, Switzerland
+  desc: Preparation and presentation of Python examples, part of a winter school of the DFG Priority Program “Cyber-physical Networking.”
+  url: ''
+- year: 2013–2016
+  title: Course “Mathematics for Electrical Engineering”
+  where: TU Dresden, Germany
+  desc: Teaching exercise lectures for groups of up to 50 engineering students.
+  url: ''

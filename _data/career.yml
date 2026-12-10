@@ -1,0 +1,18 @@
+# _data/career.yml
+
+- when: since 2023
+  what: Assistant Professor (tenure track)
+  where: Aalto University
+  current: true
+- when: '2022'
+  what: Postdoc; visiting researcher
+  where: Uppsala University; London Mathematical Laboratory
+- when: '2021'
+  what: Postdoc
+  where: RWTH Aachen University
+- when: 2017–2020
+  what: Ph.D.
+  where: KTH Stockholm and Max Planck Institute for Intelligent Systems
+- when: '2016'
+  what: Dipl.-Ing. Electrical Engineering
+  where: TU Dresden

@@ -1,0 +1,85 @@
+---
+layout: default
+permalink: /
+---
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Assistant Professor · Aalto University</p>
+    <h1>Dominik Baumann</h1>
+    <p class="lead">I lead the <a href="{{ '/research_group/' | relative_url }}">Cyber-Physical Systems Group</a> at Aalto University. We study learning and control for dynamical systems: what a learning agent should optimize, how it can learn efficiently and safely, how it can tell cause from effect, and how many agents can learn and act together with limited communication.</p>
+    <div class="chips">
+      {% for p in site.data.profiles %}<a class="chip" href="{{ p.url }}">{{ p.label }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="portrait"><img src="{{ '/images/portrait.jpg' | relative_url }}" alt="Portrait of Dominik Baumann" width="841" height="618"></div>
+</section>
+
+<section aria-label="Career">
+  <ol class="career">
+    {% for c in site.data.career %}
+    <li{% if c.current %} class="current"{% endif %}><span class="when">{{ c.when }}</span><span class="what">{{ c.what }}</span><span class="where">{{ c.where }}</span></li>
+    {% endfor %}
+  </ol>
+</section>
+
+<section class="feature" aria-labelledby="erc-h">
+  <div class="feature-text">
+    <div class="logo-plate"><img src="{{ '/images/erc-logo.png' | relative_url }}" alt="Funded by the European Union. European Research Council, established by the European Commission." width="900" height="388"></div>
+    <p class="eyebrow warm">ERC Starting Grant · 2027–2031</p>
+    <h2 id="erc-h">ErgCRL: Ergodicity-aware Continual Reinforcement Learning</h2>
+    <p>Reinforcement learning usually maximizes the expected return, an average over many hypothetical runs. When rewards compound, that average can say little about how a single agent fares over its one long run. ErgCRL develops agents that optimize the performance of their own trajectory and keep learning as their environment changes.</p>
+    <div class="links">
+      <a href="https://arxiv.org/abs/2603.10895">Ergodicity in RL, Phil. Trans. A 2026 →</a>
+      <a href="https://ergodicityeconomics.com/2023/10/20/an-ergodicity-perspective-on-reinforcement-learning/">Blog: an ergodicity perspective →</a>
+    </div>
+  </div>
+  <figure class="feature-figure">
+    {% include diagrams/ergodicity-home.svg %}
+    <div class="legend"><span><span class="solid" aria-hidden="true"></span>ensemble average</span><span><span class="dashed" aria-hidden="true"></span>typical trajectory</span></div>
+    <figcaption>Repeated bets that multiply wealth by 1.5 or 0.6 (log scale). The ensemble average grows 5% per round; a single trajectory shrinks by about 5% per round.</figcaption>
+  </figure>
+</section>
+
+<section class="split" aria-labelledby="news-h">
+  <div class="side">
+    <h2 id="news-h" class="home-title">News</h2>
+    <p class="muted">New results, talks and events from the group.</p>
+    <a class="more" href="{{ '/news/' | relative_url }}">All news →</a>
+  </div>
+  <div class="main">
+    <ol class="news">
+      {% for n in site.data.news limit: 4 %}{% include news-item.html item=n %}{% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section aria-labelledby="research-h" style="padding-top: 96px">
+  <div class="section-row">
+    <div class="section-head">
+      <h2 id="research-h" class="home-title">Research</h2>
+      <p>Learning and control for dynamical systems, organized around the questions a learning agent faces.</p>
+    </div>
+    <a class="more" href="{{ '/research/' | relative_url }}">All research areas →</a>
+  </div>
+  <div class="tiles">
+    {% for a in site.data.research.areas %}
+    <a class="tile" href="{{ '/research/' | relative_url }}#{{ a.id }}"><span class="question">{{ a.question }}</span><span class="title">{{ a.title }}</span><span class="line">{{ a.line }}</span></a>
+    {% endfor %}
+    {% assign postdocs = site.data.members | where: "status", "active" | where: "type", "postdoc" %}
+    {% assign phds = site.data.members | where: "status", "active" | where: "type", "phd" %}
+    <a class="tile group" href="{{ '/research_group/' | relative_url }}"><span class="eyebrow">Group</span><span class="title">{{ postdocs.size }} postdocs and {{ phds.size }} Ph.D. students work on these questions.</span><span class="more">Meet the group →</span></a>
+  </div>
+</section>
+
+<section aria-labelledby="awards-h" style="padding-top: 96px">
+  <div class="section-row">
+    <h2 id="awards-h" class="home-title">Awards and recognition</h2>
+    <p class="muted" style="font-size: 15px">Member of ELLIS · Principal investigator at the Finnish Center for Artificial Intelligence</p>
+  </div>
+  <div class="cards">
+    {% for w in site.data.awards %}
+    <article class="card"><span class="year">{{ w.year }}</span><h3>{{ w.title }}</h3><p>{{ w.text }}</p>{% if w.link %}<a class="link" href="{{ w.link.url }}">{{ w.link.label }} →</a>{% endif %}</article>
+    {% endfor %}
+  </div>
+</section>

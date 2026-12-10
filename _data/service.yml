@@ -1,0 +1,74 @@
+# _data/service.yml
+
+- id: community
+  title: Community roles
+  items:
+  - when: 2025–2028
+    text: Chair, Finland section of the joint chapter of the IEEE Control Systems, Robotics and Automation, and Systems, Man, and Cybernetics societies
+  - when: 2025–2028
+    text: Member, Equality, Diversity, and Inclusion Group, School of Electrical Engineering, Aalto University
+  - when: 2018–2021
+    text: Ombudsperson, Max Planck Institute for Intelligent Systems, Tübingen
+- id: journals
+  title: Journal editorial boards
+  items:
+  - when: 2027–2029
+    text: Associate Editor, IEEE Control Systems Letters
+- id: conferences
+  title: Conference committees
+  note: Program committee member, associate editor or area chair, depending on the conference.
+  items:
+  - when: '2027'
+    text: Learning for Dynamics and Control Conference (L4DC)
+  - when: 2024–2026
+    text: IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)
+  - when: '2025'
+    text: European Workshop on Reinforcement Learning (EWRL)
+  - when: 2022, 2025
+    text: IFAC Conference on Advances in Control Education
+  - when: 2021, 2022
+    text: IEEE International Conference on Multisensor Fusion and Integration (MFI)
+  - when: '2021'
+    text: International Conference on Event-based Control, Communication, and Signal Processing (EBCCSP)
+- id: events
+  title: Organized events
+  items:
+  - when: '2026'
+    text: 'Seminar “Quantum, Robotics, AI: Crossroads?”, Aalto University'
+    url: https://r8.ieee.org/finland-cssrasmc/2026/09/14/quantum-roboticsai-crossroads/
+    link: Event page
+  - when: '2025'
+    text: Joint IEEE–FCAI seminar on Smart Biomedical Systems, Helsinki (co-organizer)
+    url: https://fcai.fi/calendar/2025/11/19/joint-ieee-fcai-seminar-on-smart-biomedical-systems
+    link: Event page
+  - when: '2025'
+    text: Workshop on Emerging Trends in Automatic Control, Aalto University
+    url: https://r8.ieee.org/finland-cssrasmc/2025/09/08/seminar-of-emerging-trends-in-automatic-control-together-with-ieee-css-society/
+    link: Event page
+  - when: '2021'
+    text: 'NeurIPS competition “Learning by Doing: Controlling a Dynamical System using Control Theory, Reinforcement Learning, or Causality” (co-organizer)'
+  - when: '2020'
+    text: Open invited track “Control for Next Generation Wireless Networks”, IFAC World Congress (co-organizer)
+- id: outreach
+  title: Public outreach
+  items:
+  - when: '2026'
+    text: '“I’m a Scientist”: chatting with high-school students about AI'
+    url: https://imascientist.de/
+    link: Website
+  - when: '2025'
+    text: Contribution to a guide on AI in political communication (in German)
+    url: https://www.wahlexe.de/fileadmin/user_upload/Leitfaden_key2KI_2-25.pdf
+    link: PDF
+  - when: '2023'
+    text: Blog post “An ergodicity perspective on reinforcement learning”
+    url: https://ergodicityeconomics.com/2023/10/20/an-ergodicity-perspective-on-reinforcement-learning/
+    link: Blog
+  - when: '2022'
+    text: Talk and discussion on AI regulation, student association FMS, Uppsala University
+  - when: '2020'
+    text: Contribution to “Selected Readings on AI for Development”
+    url: https://medium.com/data-stewards-network/selected-readings-on-ai-for-development-24aff54fdc8
+    link: Medium
+  - when: 2018–2020
+    text: Open house days, Max Planck Institute for Intelligent Systems

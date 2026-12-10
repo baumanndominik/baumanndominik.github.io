@@ -1,0 +1,35 @@
+---
+layout: default
+title: Teaching
+permalink: /teaching/
+---
+<div class="page-intro">
+  <h1>Teaching</h1>
+  <p>Courses in the Electrical Engineering and Automation programme at Aalto University, plus lectures, tutorials and seminars elsewhere. Course details are on the course pages.</p>
+</div>
+
+<section class="section">
+  <h2 class="section-title">Bachelor’s and Master’s theses</h2>
+  <p class="muted" style="max-width: 760px; font-size: 16px; line-height: 1.65">I supervise Bachelor’s and Master’s theses for Aalto students in learning and control. There is no fixed list of topics: if you are interested, send me an email with a few lines on what interests you, your background, and the courses you have taken in the area. We then look together for a topic that fits your interests and our current research.</p>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Current courses</h2>
+  <div class="course-grid">
+    {% for c in site.data.teaching.current %}<a class="course" href="{{ c.url }}"><span class="tag">{{ c.level }}</span><span class="title">{{ c.title }}</span><span class="note-text">{{ c.note }}</span><span class="go">Course page ↗</span></a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Past lectures and tutorials</h2>
+  <div class="past-grid">
+    {% for p in site.data.teaching.past %}
+    <article class="past">
+      <span class="when">{{ p.year }} · {{ p.where }}</span>
+      {% if p.url != "" %}<h3><a href="{{ p.url }}">{{ p.title }} ↗</a></h3>{% else %}<h3>{{ p.title }}</h3>{% endif %}
+      <p>{{ p.desc }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>

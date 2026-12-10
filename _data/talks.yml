@@ -1,0 +1,179 @@
+# _data/talks.yml
+# Newest first. type: talk or poster.
+
+- year: 2026
+  month: Nov
+  type: talk
+  text: Kolloquium Technische Kybernetik, University of Stuttgart, Stuttgart, Germany
+- year: 2026
+  month: Sep
+  type: talk
+  text: Seminar at New York University, New York City, NY, USA
+- year: 2026
+  month: Aug
+  type: talk
+  text: Seminar at Leibniz University Hannover, Hanover, Germany
+- year: 2026
+  month: Aug
+  type: talk
+  text: Workshop on Real-World Reinforcement Learning, Hanover, Germany
+- year: 2025
+  month: Nov
+  type: talk
+  text: Workshop on Sustainable Societal Metabolisms, Leipzig, Germany
+- year: 2025
+  month: Sep
+  type: talk
+  text: IEEE Workshop on Emerging Trends in Automatic Control, Espoo, Finland
+- year: 2025
+  month: Sep
+  type: poster
+  text: European Workshop on Reinforcement Learning, Tübingen, Germany
+- year: 2025
+  month: Jul
+  type: talk
+  text: Seminar at RWTH Aachen University, Aachen, Germany
+- year: 2025
+  month: Jan
+  type: talk
+  text: Seminar at KTH Royal Institute of Technology, Stockholm, Sweden
+- year: 2024
+  month: Nov
+  type: talk
+  text: Seminar at the R&T Cluster AI & Autonomy meeting, virtual
+- year: 2024
+  month: Jul
+  type: poster
+  text: Workshop on the Foundations of RL and Control at the International Conference on Machine Learning, Vienna, Austria
+- year: 2024
+  month: Jul
+  type: poster
+  text: Workshop on Aligning Reinforcement Learning Experimentalists and Theorists at the International Conference on Machine Learning, Vienna, Austria
+- year: 2024
+  month: Feb
+  type: talk
+  text: Ergodicity Economics Conference, virtual
+- year: 2023
+  month: Dec
+  type: talk
+  text: Seminar at Nanyang Technological University, Singapore, Singapore
+- year: 2023
+  month: Dec
+  type: talk
+  text: Seminar at the National University of Singapore, Singapore, Singapore
+- year: 2023
+  month: Nov
+  type: talk
+  text: Seminar at Wrocław University of Science and Technology, Wrocław, Poland (virtual)
+- year: 2023
+  month: Nov
+  type: talk
+  text: Smart Mobility and Robotics Seminar - Future of Robotics in Finland, hosted by the IEEE Finland CSS/RAS/SMCS Joint Chapter, Espoo, Finland
+- year: 2023
+  month: Nov
+  type: poster
+  text: AI day of the Finnish Center for Artificial Intelligence (FCAI), Espoo, Finland
+- year: 2023
+  month: Jul
+  type: talk
+  text: Seminar at Osaka University, Osaka, Japan
+- year: 2023
+  month: Mar
+  type: talk
+  text: Seminar at the Finnish Center for Artificial Intelligence, Espoo, Finland
+- year: 2023
+  month: Feb
+  type: talk
+  text: Seminar at University of Turku, Turku, Finland
+- year: 2023
+  month: Jan
+  type: talk
+  text: Ergodicity Economics Conference, virtual
+- year: 2023
+  month: Jan
+  type: talk
+  text: Seminar at Helmholtz-Zentrum Dresden-Rossendorf, Dresden, Germany
+- year: 2022
+  month: Nov
+  type: talk
+  text: Seminar at TU Eindhoven, Eindhoven, The Netherlands
+- year: 2022
+  month: Nov
+  type: talk
+  text: Seminar at Oxford University, Oxford, United Kingdom
+- year: 2022
+  month: Nov
+  type: talk
+  text: Seminar at University College London, London, United Kingdom
+- year: 2022
+  month: Sep
+  type: talk
+  text: Quanser YOUser Webinar
+- year: 2022
+  month: Aug
+  type: talk
+  text: Seminar at KTH Royal Institute of Technology, Stockholm, Sweden
+- year: 2022
+  month: Apr
+  type: talk
+  text: Seminar at Aalto University, Espoo, Finland (virtual)
+- year: 2021
+  month: Nov
+  type: talk
+  text: Seminar at University of Stuttgart, Stuttgart, Germany
+- year: 2021
+  month: Sep
+  type: talk
+  text: Research Seminar on AI, RWTH Aachen University, Aachen, Germany (virtual)
+- year: 2021
+  month: Mar
+  type: talk
+  text: GMA 1.50 Workshop on Fundamentals of Networked and Learning Systems, Günzburg, Germany (virtual)
+- year: 2021
+  month: Jan
+  type: talk
+  text: Seminar at ETH Zürich, Zürich, Switzerland (virtual)
+- year: 2019
+  month: Dec
+  type: talk
+  text: IEEE Conference on Decision and Control, Nice, France
+- year: 2019
+  month: Dec
+  type: talk
+  text: Seminar at Uppsala University, Uppsala, Sweden
+- year: 2019
+  month: Nov
+  type: poster
+  text: Digitalize in Stockholm, Stockholm, Sweden
+- year: 2019
+  month: Sep
+  type: talk
+  text: GMA 1.40 Workshop on Systems and Control Theory, Anif, Austria
+- year: 2019
+  month: Mar
+  type: talk
+  text: GMA 1.50 Workshop on Fundamentals of Networked and Learning Systems, Günzburg, Germany
+- year: 2018
+  month: Nov
+  type: poster
+  text: Bosch Conference on Artificial Intelligence, Renningen, Germany
+- year: 2018
+  month: Jun
+  type: talk
+  text: Reglermöte (Swedish Control Conference), Stockholm, Sweden
+- year: 2018
+  month: Feb
+  type: poster
+  text: Max Planck ETH Workshop on Learning Control, Zürich, Switzerland
+- year: 2017
+  month: Aug
+  type: talk
+  text: Seminar at KTH Royal Institute of Technology, Stockholm, Sweden
+- year: 2017
+  month: May
+  type: poster
+  text: PhD School on Cyber-Physical Systems, Lucca, Italy
+- year: 2016
+  month: Oct
+  type: talk
+  text: Seminar at Max Planck Institute for Intelligent Systems, Tübingen, Germany
