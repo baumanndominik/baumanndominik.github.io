@@ -3,16 +3,16 @@
 - id: community
   title: Community roles
   items:
-  - when: 2025–2026
+  - when: 2025–2028
     text: Chair, Finland section of the joint chapter of the IEEE Control Systems, Robotics and Automation, and Systems, Man, and Cybernetics societies
-  - when: 2025–2026
+  - when: 2025–2028
     text: Member, Equality, Diversity, and Inclusion Group, School of Electrical Engineering, Aalto University
   - when: 2018–2021
     text: Ombudsperson, Max Planck Institute for Intelligent Systems, Tübingen
 - id: journals
   title: Journal editorial boards
   items:
-  - when: from 2027
+  - when: 2027–2029
     text: Associate Editor, IEEE Control Systems Letters
 - id: conferences
   title: Conference committees
