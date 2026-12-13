@@ -23,7 +23,8 @@ script: /assets/js/publications.js
 <section class="year-group" data-year>
   <h2>{{ y.name }}</h2>
   <ol>
-    {% for p in y.items %}
+    {% assign items = y.items | sort: "month" | reverse %}
+    {% for p in items %}
     <li class="pub" data-type="{{ p.type }}">
       {% if p.links %}<a class="t" href="{{ p.links[0].url }}">{{ p.title }}</a>{% else %}<span class="t">{{ p.title }}</span>{% endif %}
       <p class="a">{{ p.authors | replace: "Dominik Baumann", "<strong>Dominik Baumann</strong>" }}</p>
