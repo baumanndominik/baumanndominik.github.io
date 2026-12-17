@@ -2,6 +2,24 @@
 # Newest first: by year, then by month (1-12). /publications/ groups them by year in this order.
 # type: journal, conference, report or thesis. Entries without a month go last within their year.
 
+- year: 2027
+  month: 4
+  type: conference
+  authors: Kintan Saha, Hamed Masoudi, Xinyi Sheng, Dominik Baumann, Joni Pajarinen, and Arsenii Mustafin
+  title: 'V-SHARE: Provable convergence guarantees for advantage-based algorithms'
+  venue: International Conference on Learning Representations
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2610.21448
+- year: 2027
+  month: 4
+  type: conference
+  authors: Wenyan Yang, Arsenii Mustafin, Dominik Baumann, Joni Pajarinen, and Simone Parisi
+  title: 'SUN: Reaching for novelty in reinforcement learning'
+  venue: International Conference on Learning Representations
+  links:
+  - label: arXiv
+    url: https://arxiv.org/abs/2609.08642
 - year: 2026
   month: 12
   type: conference

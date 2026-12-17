@@ -3,6 +3,16 @@
 # date: "Mon YYYY"; kind: short label (CDC, Talk, Grant, ...); links are optional.
 
 - date: Dec 2026
+  kind: ICLR
+  title: Two papers accepted at ICLR 2027
+  where: ICLR 2027
+  text: V-SHARE shares value estimates across actions and corrects the resulting bias with importance weighting; the paper gives the first complete convergence and finite-sample analysis of such advantage-based methods. SUN guides exploration by choosing goals that are both novel and reachable, using successor value functions.
+  links:
+  - label: 'arXiv: V-SHARE'
+    url: https://arxiv.org/abs/2610.21448
+  - label: 'arXiv: SUN'
+    url: https://arxiv.org/abs/2609.08642
+- date: Dec 2026
   kind: CDC
   title: Two papers on safe learning
   where: CDC 2026 · Honolulu

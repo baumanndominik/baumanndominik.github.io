@@ -23,6 +23,9 @@ areas:
   text: Value-based methods such as Q-learning learn the value of every action separately, so actions that are rarely tried slow learning down. We develop algorithms that share information across actions, for example advantage-based methods that split values into a common state value and action-specific advantages, and prove that they converge, with finite-sample guarantees on how much data they need. This builds on a unified analysis of value iteration in the discounted and the average-reward setting.
   line: Algorithms that share information across actions, with convergence and finite-sample guarantees.
   papers:
+  - title: 'V-SHARE: provable convergence guarantees for advantage-based algorithms'
+    venue: ICLR 2027
+    url: https://arxiv.org/abs/2610.21448
   - title: 'Revisiting value iteration: unified analysis of discounted and average-reward cases'
     venue: NeurIPS 2026
     url: https://arxiv.org/abs/2510.23914
