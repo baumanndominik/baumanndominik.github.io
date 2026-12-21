@@ -5,7 +5,7 @@
 - date: Dec 2026
   kind: ICLR
   title: Two papers accepted at ICLR 2027
-  where: ICLR 2027
+  where: ICLR 2027 · San Francisco
   text: V-SHARE shares value estimates across actions and corrects the resulting bias with importance weighting; the paper gives the first complete convergence and finite-sample analysis of such advantage-based methods. SUN guides exploration by choosing goals that are both novel and reachable, using successor value functions.
   links:
   - label: 'arXiv: V-SHARE'
