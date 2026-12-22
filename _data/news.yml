@@ -3,6 +3,14 @@
 # date: "Mon YYYY"; kind: short label (CDC, Talk, Grant, ...); links are optional.
 
 - date: Dec 2026
+  kind: ELLIS
+  title: Associate faculty of the ELLIS Institute Finland
+  where: ELLIS Institute Finland
+  text: I joined the ELLIS Institute Finland as associate faculty.
+  links:
+  - label: ELLIS Institute Finland
+    url: https://www.ellisinstitute.fi/people
+- date: Dec 2026
   kind: ICLR
   title: Two papers accepted at ICLR 2027
   where: ICLR 2027 · San Francisco
